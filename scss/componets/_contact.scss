@@ -1,0 +1,22 @@
+.contact{
+    &__container{
+        padding: 3rem;
+    }
+    &__address{
+        font-size: 1rem;
+        font-weight: bold;
+        color: var(--title-color);
+           }
+    &__info{
+        display: grid;
+        row-gap: 0.75rem;
+    }
+    &__description{
+        text-align: center;
+    }
+    &__information{
+        font-weight: 400;
+        color: var(--title-color);
+    }
+
+}
